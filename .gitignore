@@ -1,0 +1,12 @@
+# Environment
+.env
+
+# SQLite database
+*.db
+*.db-journal
+
+# Build artifacts
+/go-api-gateway
+
+# OS
+.DS_Store
